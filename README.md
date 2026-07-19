@@ -1,4 +1,4 @@
-# CTF-Hot
+# CTF-Hot 🔥
 
 Este repositório reúne as soluções que desenvolvi para os desafios do CTF do Programa de Estágio Hotmart 2026.
 
